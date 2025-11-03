@@ -1,0 +1,11 @@
+.blue{background-color: dodgerblue;}
+.blue2{
+    color:dodgerblue ;
+}
+
+.btn{
+border: none;
+width: 250px;
+height: 25px;
+background-color: blue;
+}

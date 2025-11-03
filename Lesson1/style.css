@@ -1,0 +1,9 @@
+h1{
+text-align:center ;
+border: 5px solid red;
+}
+.box{
+width: 100px;
+height: 100px;
+border: 2px dashad black;
+}
