@@ -1,0 +1,28 @@
+.box-Model {
+background-color:white
+ padding: 20px;
+border: 5px solid white
+margin: 30px;
+}
+.content {
+background-color: white;
+padding: 10px;
+border: 2px solid lightgray;
+}
+.padding {
+background-color: lightyellow;
+padding: 10px;
+border: 2px solid gold;
+}
+.border {
+background-color: lightblue;
+padding: 10px;
+border: 2px solid blue;
+}
+.margin {
+margin: 0px;
+width: 350px;
+height: 350px;
+padding: 10px;
+border: 2px solid red;
+}

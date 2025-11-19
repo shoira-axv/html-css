@@ -1,0 +1,26 @@
+*{
+margin: ;
+background-color: yellow;
+}
+.nav{
+position: relative;
+width: 100;
+}
+.logo{
+width: 40px;
+height: 40px;
+background-image:url(circle_PNG7-300x300.png) ;
+}
+.menu{
+position: absolute;
+top: 0;
+right: 25px;
+width: 50px;
+height: 40px;
+background-size: cover;
+background-image: url(circle_PNG7-300x300.png);
+}
+.continer{
+padding: 10px;
+position: relative;
+}

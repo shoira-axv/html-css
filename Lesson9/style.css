@@ -1,0 +1,38 @@
+
+div{
+width: 200px;
+height: 200px;
+position: absolute;
+}
+.box{
+background-color: rgb(213, 17, 17);
+border: solid black;
+}
+
+.box2{
+background-color: rgb(43, 226, 107);
+top: 50px;
+left: 50px;
+border: solid black;
+}
+
+.box3{
+background-color: rgb(14, 160, 197);
+top: 150px;
+right: px;
+border: solid black;
+}
+
+.box4{
+background-color: rgb(54, 54, 200);
+top: 100px;
+left: 100px;
+border: solid yellow;
+}
+button{
+position: relative;
+left: 10px;
+top: 10px;
+border: none;
+
+}
